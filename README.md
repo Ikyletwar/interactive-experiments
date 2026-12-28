@@ -1,0 +1,21 @@
+# Interactive Experiments
+
+Three standalone, browser-native interactive projects by Ikyletwar.
+
+## Projects
+
+- [Hephaestus](hephaestus.html) — cellular automata sandbox with materials and presets.
+- [Kanban Focus Timer](kanban-focus-timer.html) — local-first task board with focus timers.
+- [Dyson Sphere Core](dyson-sphere-core.html) — stellar-energy idle clicker with upgrades and rebirth.
+
+## Run locally
+
+Open any HTML file directly in a modern browser. No build step or external dependencies are required.
+
+## GitHub Pages
+
+Once Pages is enabled, the project pages are available at:
+
+- https://ikytlewar.github.io/interactive-experiments/hephaestus.html
+- https://ikytlewar.github.io/interactive-experiments/kanban-focus-timer.html
+- https://ikytlewar.github.io/interactive-experiments/dyson-sphere-core.html
