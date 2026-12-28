@@ -30,6 +30,6 @@ Open any HTML file directly in a modern browser. No build step or external depen
 
 Once Pages is enabled, the project pages are available at:
 
-- https://ikytlewar.github.io/interactive-experiments/hephaestus.html
-- https://ikytlewar.github.io/interactive-experiments/kanban-focus-timer.html
-- https://ikytlewar.github.io/interactive-experiments/dyson-sphere-core.html
+- https://ikyletwar.github.io/interactive-experiments/hephaestus.html
+- https://ikyletwar.github.io/interactive-experiments/kanban-focus-timer.html
+- https://ikyletwar.github.io/interactive-experiments/dyson-sphere-core.html
