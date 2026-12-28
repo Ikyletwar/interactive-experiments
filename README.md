@@ -8,6 +8,20 @@ Three standalone, browser-native interactive projects by Ikyletwar.
 - [Kanban Focus Timer](kanban-focus-timer.html) — local-first task board with focus timers.
 - [Dyson Sphere Core](dyson-sphere-core.html) — stellar-energy idle clicker with upgrades and rebirth.
 
+## Screenshots
+
+### Hephaestus
+
+![Hephaestus cellular automata sandbox](hephaestus.png)
+
+### Kanban Focus Timer
+
+![Kanban Focus Timer task board](kanban-focus-timer.png)
+
+### Dyson Sphere Core
+
+![Dyson Sphere Core idle clicker](dyson-sphere-core.png)
+
 ## Run locally
 
 Open any HTML file directly in a modern browser. No build step or external dependencies are required.
